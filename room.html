@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- ПЕСОЧНИЦА КОМНАТ (ТЗ 24.11): разборная комната из файла rooms/<id>.json, вход src/room_main.js. Только в предварительной
-       и тестовой сборке (vite.config.js). Политика та же, что у игры, плюс 'wasm-unsafe-eval': Rapier - WebAssembly. Сети нет
-       вовсе: комната, физика и тексты лежат в сборке. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' data:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+       и тестовой сборке (vite.config.js). Политика та же, что у игры, плюс 'wasm-unsafe-eval': Rapier - WebAssembly. Сеть -
+       только ящик телеметрии комнаты-доказательства (rtc.harma.cc; приборы - локальный ящик на 127.0.0.1): комната, физика
+       и тексты лежат в сборке. До 29.11 ящика в connect-src не было, и пачка «Холодильной» молча не уходила (fetch
+       блокировался политикой, клиент глотал ошибку); сторож - tests/test_drift_proof_tel.py dpt09 и test_drift_proof_live. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' data: https://rtc.harma.cc http://127.0.0.1:*; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="robots" content="noindex">
   <title>ДРЕЙФ · песочница комнат</title>
   <style>
@@ -15,7 +17,7 @@
     #err { position: fixed; inset: 0; display: grid; place-items: center; padding: 16px; color: #fde467; font: 16px/1.4 system-ui, sans-serif; text-align: center; }
     #err[hidden] { display: none; }
   </style>
-  <script type="module" crossorigin src="./room/room-BjqRI3Ne.js"></script>
+  <script type="module" crossorigin src="./room/room-Db18rrCl.js"></script>
 </head>
 <body>
   <div id="err" hidden></div>
