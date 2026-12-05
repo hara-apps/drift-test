@@ -11,6 +11,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; connect-src 'self' data: blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="robots" content="noindex">
   <title>ДРЕЙФ · внешний мир</title>
+  <!-- иконка вкладки (04.12): без неё браузер сам просит /favicon.ico и пишет 404 в консоль (замер Рена на M1). Сторож: правило pwa в tools/fullscreen_check.mjs -->
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
   <style>
     html, body { margin: 0; height: 100%; background: #000; overflow: hidden; touch-action: none; }
     canvas { display: block; }
@@ -24,7 +26,7 @@
     #cams[hidden] { display: none; }
     #credits { position: fixed; left: 8px; bottom: 8px; max-width: min(40em, calc(100vw - 32px)); color: #8f9aa6; font: 11px/1.3 system-ui, sans-serif; pointer-events: none; }
   </style>
-  <script type="module" crossorigin src="./world/world-Dgei7FRv.js"></script>
+  <script type="module" crossorigin src="./world/world-B0-6gGZo.js"></script>
 </head>
 <body>
   <div id="err" hidden></div>
