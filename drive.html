@@ -10,6 +10,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' data:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="robots" content="noindex">
   <title>ДРЕЙФ · песочница езды</title>
+  <!-- иконка вкладки (04.12): без неё браузер сам просит /favicon.ico и пишет 404 в консоль (замер Рена на M1). Сторож: правило pwa в tools/fullscreen_check.mjs -->
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
   <style>
     html, body { margin: 0; height: 100%; background: #05070a; overflow: hidden; color: #e8e4dc; font: 14px/1.35 system-ui, sans-serif; }
     canvas { display: block; touch-action: none; }
