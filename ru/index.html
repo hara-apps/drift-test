@@ -40,8 +40,8 @@
       color: #cfe2ff; background: rgba(4, 8, 12, .55); border-radius: 4px; pointer-events: none; white-space: nowrap; }
     #err[hidden], #fps[hidden], #hint[hidden] { display: none; }
   </style>
-  <script type="module" crossorigin src="./assets/index-r69_UnKf.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/operator--lVKZNUn.js">
+  <script type="module" crossorigin src="./assets/index-CL5fyvig.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/operator-DGGP7mNi.js">
   <link rel="manifest" href="ru/manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
   <link rel="apple-touch-icon" href="icon-180.png">
@@ -54,5 +54,9 @@
 <body>
   <div id="fps" hidden>FPS …</div>
   <div id="err" hidden></div>
+  <!-- честный отказ ниже пола браузера (iOS / Safari 16.4): классический скрипт на старом синтаксисе ДО модуля -
+       модуль на старом движке не разбирается и молчит (public/old_gate.js, сторож tests/test_drift_oldgate.py) -->
+  <script src="./floor_probe.js"></script>
+  <script src="./old_gate.js"></script>
 </body>
 </html>
